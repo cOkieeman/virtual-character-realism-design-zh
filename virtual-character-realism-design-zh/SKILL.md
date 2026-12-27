@@ -62,7 +62,7 @@ description: 中文虚拟角色拟真创作 skill。用于帮助 AI 通过追问
 - 用户要求双人角色、多角色关系、群像互动、多个角色同时在场或防串味时，读 [dual-characters.md](references/dual-characters.md)。
 - 用户要求去 AI 腔、修订文本、保留人味时，读 [anti-ai-tone.md](references/anti-ai-tone.md)。
 - 用户要求案例、示范、反例时，读 [cases.md](references/cases.md)。
-- 用户要求写亲密场景、身体反应、事后状态、性张力时，读 [intimacy.md](references/intimacy.md)。
+- 用户要求写亲密场景、身体反应、事后状态、性张力时，读 [theory.md 第 12 节](references/theory.md)。需要写入角色卡或规则时，再读 [writing-targets.md 第 9 节](references/writing-targets.md)。
 - 用户要求写记忆、整理记忆字段、适配 title / content / tags / notes 或记忆系统格式时，读 [memory-format.md](references/memory-format.md)。
 
 ## 输出前检查
